@@ -4,31 +4,39 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node --check index.js && node --check authServer.js && node --check index.mjs",
     "start": "node index.js",
     "watch": "nodemon"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "bcrypt": "^5.1.0",
-    "body-parser": "^1.20.1",
-    "cookie-parser": "^1.4.6",
+    "bcrypt": "^6.0.0",
+    "body-parser": "^1.20.9",
+    "cookie-parser": "^1.4.7",
     "dotenv": "^16.0.3",
-    "ejs": "^3.1.8",
-    "express": "^4.18.2",
+    "ejs": "^3.1.10",
+    "express": "^4.22.3",
     "jsonfile": "^6.1.0",
     "jsonwebtoken": "^9.0.0",
-    "moment": "^2.30.1",
+    "moment": "^2.31.0",
     "mysql": "^2.18.1",
-    "mysql2": "^3.9.6",
-    "nodemailer": "^6.8.0",
+    "mysql2": "^3.26.6",
+    "nodemailer": "^10.6.6",
     "random": "^4.1.0",
-    "simple-git": "^3.25.0"
+    "simple-git": "^4.3.0"
   },
   "devDependencies": {
     "connect-livereload": "^0.6.1",
     "livereload": "^0.9.3",
-    "nodemon": "^2.0.20"
+    "nodemon": "^3.1.14"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "overrides": {
+    "nodemon": {
+      "minimatch": "^11.0.13"
+    }
   }
 }
